@@ -1,0 +1,1 @@
+import{b as o}from"./bootstrap-1e4f8f58.js";import{j as e}from"./jquery-5af47638.js";window.$=window.jQuery=e;window.bootstrap=o;$(document).ready(function(){$("#categories").select2({placeholder:"Select categories",allowClear:!0,width:"100%"})});

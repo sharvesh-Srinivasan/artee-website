@@ -1,0 +1,30 @@
+{
+  "_bootstrap-1e4f8f58.js": {
+    "file": "assets/bootstrap-1e4f8f58.js"
+  },
+  "_jquery-5af47638.js": {
+    "file": "assets/jquery-5af47638.js"
+  },
+  "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff": {
+    "file": "assets/bootstrap-icons-f55513b7.woff",
+    "src": "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff"
+  },
+  "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2": {
+    "file": "assets/bootstrap-icons-6c757103.woff2",
+    "src": "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-4bbac2ae.js",
+    "imports": [
+      "_bootstrap-1e4f8f58.js",
+      "_jquery-5af47638.js"
+    ],
+    "isEntry": true,
+    "src": "resources/js/app.js"
+  },
+  "resources/sass/app.scss": {
+    "file": "assets/app-98d80090.css",
+    "isEntry": true,
+    "src": "resources/sass/app.scss"
+  }
+}

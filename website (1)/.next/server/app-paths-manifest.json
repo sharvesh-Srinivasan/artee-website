@@ -1,0 +1,6 @@
+{
+  "/page": "app/page.js",
+  "/(products)/shop-left-sidebar/page": "app/(products)/shop-left-sidebar/page.js",
+  "/(products)/shop-collection/page": "app/(products)/shop-collection/page.js",
+  "/(custom-pages)/[slug]/page": "app/(custom-pages)/[slug]/page.js"
+}
